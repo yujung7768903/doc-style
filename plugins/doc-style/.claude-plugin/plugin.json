@@ -1,6 +1,6 @@
 {
   "name": "doc-style",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "문서 작성 규칙. 독자·목적·유형 확인 → 구성안 확인 → 개조식 본문.",
   "author": {
     "name": "yujung7768903"
