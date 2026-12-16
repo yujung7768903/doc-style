@@ -1,0 +1,14 @@
+{
+  "name": "doc-style",
+  "description": "문서 작성 스킬 doc-style 단독 마켓플레이스.",
+  "owner": {
+    "name": "yujung7768903"
+  },
+  "plugins": [
+    {
+      "name": "doc-style",
+      "source": "./plugins/doc-style",
+      "description": "Jira·Confluence·README·보고서를 쓸 때 독자·목적·유형을 먼저 정하고, 구성안을 확인받은 뒤 개조식으로 쓰는 스킬."
+    }
+  ]
+}
